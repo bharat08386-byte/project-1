@@ -77,3 +77,8 @@ u {
     display: block;
     margin-left: auto;
 }
+button {
+    background-color: green;
+    color: white;
+    border-radius: 10px;
+}
